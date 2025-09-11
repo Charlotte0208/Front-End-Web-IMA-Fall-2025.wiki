@@ -24,7 +24,6 @@ In class, I partnered up with a classmate next to me and we worked on the progra
         </li>
       </ul>
       <center><a href="https://dimsumpalace.com/" target="_blank">dim sum palace</a></center>
-      <img src="image.png" alt="Screenshot" width="600" height="300">
     </header>
     <main>
       <h2 style="color:rgb(197,156,43)">About Us:</h2>
@@ -39,12 +38,13 @@ In class, I partnered up with a classmate next to me and we worked on the progra
       <li>
         Sea food
       </li>
-      <img src="image2.png" alt="Screenshot" width="600" height="400">
     </main>
     <footer>
     </footer>
   </body>
 </html>
+
+
 
 Basically, we tried out different ways of changing features on the webpage and we made an introductory page to a restaurant.
 
