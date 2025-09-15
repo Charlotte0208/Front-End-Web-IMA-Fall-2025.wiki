@@ -6,11 +6,6 @@ In class, I partnered up with a classmate next to me and we worked on the progra
 <!DOCTYPE html>
 <!--Charlotte & Iris-->
 <html lang="en">
-  <head>
-    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/addons/p5.sound.min.js"></script>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <meta charset="utf-8" />
 
   </head>
   <body>
