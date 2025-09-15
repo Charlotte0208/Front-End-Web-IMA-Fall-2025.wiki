@@ -1,5 +1,3 @@
-Welcome to the Front-End-Web-IMA-Fall-2025 wiki!
-
 9.4
 This week we learned the basics about HTML and CSS. According to the Professor, these are both mark up languages that enables the conputer to understand what each line in the code stands for.
 
