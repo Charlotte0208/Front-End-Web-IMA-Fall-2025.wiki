@@ -39,8 +39,8 @@ In class, I partnered up with a classmate next to me and we worked on the progra
 
 
 
-Basically, we tried out different ways of changing features on the webpage and we made an introductory page to a restaurant.
+# # Basically, we tried out different ways of changing features on the webpage and we made an introductory page to a restaurant.
 
-I have learned Python and JavaScript and C# before, but HTML and CSS are very different from the programming languages that I learned before. It seems to me that HTML and CSS, aka mark up languages, are more straightforward in terms of the way we write the language. And we can directly see the results of our inputs on a webpage in p5.js editor, which made writing in HTML more interesting.
+# # I have learned Python and JavaScript and C# before, but HTML and CSS are very different from the programming languages that I learned before. It seems to me that HTML and CSS, aka mark up languages, are more straightforward in terms of the way we write the language. And we can directly see the results of our inputs on a webpage in p5.js editor, which made writing in HTML more interesting.
 
-After class, I looked into http://www.dontfeartheinternet.com/ to learn more about the basics of HTML & CSS. 
+# # After class, I looked into http://www.dontfeartheinternet.com/ to learn more about the basics of HTML & CSS. 
