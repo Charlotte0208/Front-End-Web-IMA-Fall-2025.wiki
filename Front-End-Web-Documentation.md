@@ -1,4 +1,4 @@
-9.4
+# 9.4
 This week we learned the basics about HTML and CSS. According to the Professor, these are both mark up languages that enables the conputer to understand what each line in the code stands for.
 
 In class, I partnered up with a classmate next to me and we worked on the program below together:
