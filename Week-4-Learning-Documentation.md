@@ -3,3 +3,5 @@ This week, I studied flexbox for layout and media queries for adapting layouts t
 Media queries reframed “responsive design” for me as feature-based styling rather than a list of device breakpoints. Beyond width, I learned I can respond to orientation, pixel density, and user preferences like reduced motion or color scheme, and combine conditions with clear logical operators. This encourages a mobile-first, progressive approach that start with a solid base and layer enhancements only when the environment supports them. 
 
 Bringing them together, I now plan layouts in two steps. First, build a clean, single-column flow using flexbox so items align and share space predictably. Second, introduce media queries only when content or tasks require a different arrangement, choosing conditions tied to the real viewports, hover capability, or user motion preference. This separates structure from adaptation and keeps styles easier to reason about and maintain.
+
+Here is the link to my Week 4 Craigslist assignment: https://charlotte0208.github.io/Front-End-Web-IMA-Fall-2025/Week4_craigslist/
